@@ -8,6 +8,7 @@ const MAX_CHARS = 600;
 
 function modeLabel(mode: string | null, model: string | null): string {
   if (mode === "claude") return model ? model.replace(/^claude-/, "claude ").replace(/-(\d+)-(\d+)$/, " $1.$2") : "claude";
+  if (mode === "openrouter") return model ? `${model.split("/").pop()?.replace(/:free$/, "")} · free model` : "free model";
   if (mode === "index") return "offline index";
   if (mode === "limit") return "rate limited";
   return "ready";
@@ -84,7 +85,8 @@ export default function AskLog({ suggestions }: { suggestions: string[] }) {
               <span className="text-accent">$</span> ask anything about Bobi&apos;s work
             </p>
             <p className="mt-2 text-faint">
-              Answers come only from the facts on this page. Nothing is made up; if it isn&apos;t here, it says so.
+              Answers come only from the facts on this page. Nothing is made up; if it isn&apos;t here, it says so. Questions go to the AI
+              provider to get an answer, so please don&apos;t type personal data.
             </p>
             <div className="mt-5 flex flex-wrap gap-2">
               {suggestions.map((s) => (

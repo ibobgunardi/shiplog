@@ -106,8 +106,7 @@ export default function Home() {
           <section aria-labelledby="ask-title">
             <SectionHead id="ask" index="01" kicker="ask the log" title="Don't read my CV. Ask it.">
               
-                A Claude-powered assistant that answers only from the facts on this page, with refusal fallbacks, prompt caching, rate limits and an offline index
-                when the model is unavailable. The same habits I bring to client AI work.
+                An AI assistant that answers only from the facts on this page. It streams, rate-limits, falls back across models, and drops to an offline index when no model is available: the same habits I bring to client AI work. It runs on Claude or on free open models (NVIDIA Nemotron via OpenRouter); the badge shows which one answered.
             </SectionHead>
             <AskLog suggestions={suggestedQuestions} />
           </section>
@@ -272,7 +271,7 @@ export default function Home() {
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-6 font-mono text-xs text-faint">
           <span>© 2026 {person.name} · {person.location}</span>
           <span>
-            Next.js on Vercel · Claude API ·{" "}
+            Next.js on Vercel · Claude API or open models ·{" "}
             <a href={site.repo} target="_blank" rel="noreferrer" className="text-muted hover:text-accent">
               source
             </a>
