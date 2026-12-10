@@ -76,8 +76,8 @@ function skillFact(): Fact {
 export const facts: Fact[] = [...extraFacts.map((f) => ({ ...f, curated: true })), ...productFacts(), ...releaseFacts(), ossFact(), skillFact()];
 
 // Deterministic: no dates or request data, so the prompt cache prefix stays stable.
-export function buildSystemPrompt(): string {
-  const profile = [
+export function profileMarkdown(): string {
+  return [
     `# ${person.name}: ${person.role}`,
     `Location: ${person.location}. ${person.availability}.`,
     "",
@@ -103,7 +103,10 @@ export function buildSystemPrompt(): string {
     "## Other facts",
     ...extraFacts.map((f) => `- ${f.title}: ${f.text}`),
   ].join("\n");
+}
 
+export function buildSystemPrompt(): string {
+  const profile = profileMarkdown();
   return `You are the assistant on ${person.name}'s portfolio site. Visitors are mostly recruiters, hiring managers and engineers deciding whether to talk to him.
 
 Rules:

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Suspense } from "react";
 import AgentReplay from "@/components/AgentReplay";
 import AskLog from "@/components/AskLog";
@@ -62,9 +63,19 @@ export default function Home() {
           <div className="glow pointer-events-none absolute inset-0" aria-hidden />
           <div className="relative mx-auto grid max-w-6xl gap-12 px-5 pb-16 pt-16 sm:pt-24 lg:grid-cols-[1.15fr_1fr] lg:items-center">
             <div>
-              <div className="inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent-dim/30 px-3 py-1 font-mono text-xs text-accent">
-                <span className="pulse-dot h-1.5 w-1.5 rounded-full bg-accent" />
-                open to work · remote or Jakarta
+              <div className="flex items-center gap-4">
+                <Image
+                  src={site.photo}
+                  alt="Bobi Gunardi"
+                  width={72}
+                  height={72}
+                  priority
+                  className="h-16 w-16 rounded-full border-2 border-accent/60 object-cover sm:h-[72px] sm:w-[72px]"
+                />
+                <div className="inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent-dim/30 px-3 py-1 font-mono text-xs text-accent">
+                  <span className="pulse-dot h-1.5 w-1.5 rounded-full bg-accent" />
+                  open to work · remote or Jakarta
+                </div>
               </div>
               <h1 className="mt-6 text-5xl font-semibold leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl">
                 Bobi Gunardi

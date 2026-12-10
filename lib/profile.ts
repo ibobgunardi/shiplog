@@ -6,9 +6,11 @@ export const site = {
   url: "https://bobigunardi.vercel.app",
   repo: "https://github.com/ibobgunardi/shiplog",
   name: "Bobi Gunardi",
-  title: "Bobi Gunardi · Full-stack engineer who ships and runs it",
+  title: "Bobi Gunardi · Full-Stack Engineer (Laravel, React, Go, AI)",
   description:
-    "Full-stack engineer, 15 years. Laravel, React/TypeScript, Go and Docker in production; AI agents with a human in the loop; 30 merged open-source PRs. Open to full-stack, backend and forward-deployed roles.",
+    "Bobi Gunardi, full-stack engineer in Indonesia: Laravel, React/TypeScript, Go, Docker and AI agents. 15 years, 30 merged open-source PRs. Open to remote roles.",
+  photo: "/bobi-gunardi.jpg",
+  updated: "2026-12-10",
 };
 
 export const person = {
