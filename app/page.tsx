@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import AgentReplay from "@/components/AgentReplay";
 import AskLog from "@/components/AskLog";
 import DeployLog from "@/components/DeployLog";
+import GitLabActivity from "@/components/GitLabActivity";
 import OpenSource from "@/components/OpenSource";
 import Pipeline from "@/components/Pipeline";
 import { changelog, person, products, site, skills, stats, suggestedQuestions } from "@/lib/profile";
@@ -197,6 +198,9 @@ export default function Home() {
                 written.
             </SectionHead>
             <Pipeline />
+            <Suspense fallback={null}>
+              <GitLabActivity />
+            </Suspense>
           </section>
 
           {/* Open source */}
