@@ -30,7 +30,7 @@ export type Stat = { value: string; label: string; proof: string };
 
 export const stats: Stat[] = [
   { value: "45+", label: "production releases in four weeks", proof: "Client portal v1.4.25 → v1.5.0, 11 Nov – 4 Dec 2026" },
-  { value: "60", label: "browser-extension versions shipped", proof: "GP Connect 1.0.60, 3 Dec 2026" },
+  { value: "60", label: "browser-extension versions shipped", proof: "Client request tool 1.0.60, 3 Dec 2026" },
   { value: "30", label: "merged PRs in 13 open-source projects", proof: "Tailscale, go-git, Laravel Horizon, urfave/cli, mailcow…" },
   { value: "6", label: "production services I deploy and run", proof: "Docker Compose behind Caddy and Traefik" },
 ];
@@ -40,7 +40,7 @@ export type LogLine = { date: string; kind: "release" | "merge" | "ship" | "ops"
 // Real, dated events. Newest first.
 export const deployLog: LogLine[] = [
   { date: "2026-12-04", kind: "release", text: "gorilla-panel v1.5.0 tagged → production" },
-  { date: "2026-12-03", kind: "ship", text: "gp-connect extension 1.0.60 shipped" },
+  { date: "2026-12-03", kind: "ship", text: "client request tool 1.0.60 shipped" },
   { date: "2026-11-11", kind: "release", text: "gorilla-panel v1.4.25: first of 45+ releases in four weeks" },
   { date: "2026-10-08", kind: "ship", text: "gorilla-radar: Stripe → Tpay, plans paid upfront" },
   { date: "2026-08-20", kind: "merge", text: "go-git/go-git #2178 merged" },
@@ -62,7 +62,7 @@ export type Product = {
 
 export const products: Product[] = [
   {
-    name: "GP Connect",
+    name: "Client request tool",
     tagline: "Report a change on any website, get an AI quote, pay, done.",
     role: "Built it from a working demo to production · Softgorillas",
     stack: ["Chrome MV3", "Node.js", "Claude API", "ClickUp", "Shopify"],
@@ -182,7 +182,7 @@ export const changelog: Release[] = [
     kind: "Remote contract",
     changes: [
       "Own the client portal's release train: 45+ tagged production releases in four weeks.",
-      "Built GP Connect and its Claude-powered, human-approved browser agent.",
+      "Built a client request tool and its Claude-powered, human-approved browser agent.",
       "Deploy and run six production sites and services: Docker Compose, Caddy, Traefik, GitHub Actions, nightly PostgreSQL backups with tested restores.",
       "Payments and integrations for the Polish market: Tpay with BLIK, Fakturownia, ClickUp, Jira, Shopify.",
     ],

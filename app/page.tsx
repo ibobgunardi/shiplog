@@ -127,7 +127,7 @@ export default function Home() {
           <section aria-labelledby="agent-title">
             <SectionHead id="agent" index="02" kicker="human in the loop" title="An agent I built, step by step.">
               
-                GP Connect&apos;s agent changes settings in a client&apos;s shop admin, one step at a time, and only after the owner approves. Try it on a demo
+                The client request tool&apos;s agent changes settings in a client&apos;s shop admin, one step at a time, and only after the owner approves. Try it on a demo
                 page, including a planted prompt injection. This replay is scripted for the site; the real agent asks the Claude API for every step.
             </SectionHead>
             <AgentReplay />
